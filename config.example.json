@@ -1,0 +1,13 @@
+{
+  "microsoft": {
+    "client_id": "YOUR_AZURE_AD_APP_CLIENT_ID",
+    "authority": "https://login.microsoftonline.com/common",
+    "scopes": [
+      "Mail.Read",
+      "Mail.ReadWrite",
+      "Calendars.Read",
+      "Calendars.ReadWrite",
+      "User.Read"
+    ]
+  }
+}
